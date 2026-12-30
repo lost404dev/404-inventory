@@ -1,0 +1,32 @@
+name: "Support · Suporte · サポート"
+description: "Setup, controls or compatibility · Instalação, controles ou compatibilidade · 導入、操作、互換性"
+title: "[Help] "
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English, português ou 日本語. This is public. Não inclua senhas, tokens, IPs ou e-mails. 個人情報は書かないでください。
+  - type: dropdown
+    id: topic
+    attributes:
+      label: "Topic · Assunto · 項目"
+      options:
+        - "Setup · Instalação · 導入"
+        - "Controls · Controles · 操作"
+        - "Compatibility · Compatibilidade · 互換性"
+        - "Other · Outro · その他"
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: "How can we help? · Como podemos ajudar? · どんなことでお困りですか？"
+      description: "Tell us what you want to do and what you tried. · Conte o que quer fazer e o que já tentou. · 目的と試したことを書いてください。"
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: "Versions if known · Versões, se souber · バージョン（わかる範囲で）"
+      placeholder: "Minecraft / Loader / [404] Inventory"
